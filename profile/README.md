@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/cci-banner.png" alt="Cadence Continuity Incorporated - Continuity requires proof, not promise." width="760" />
+  <img src="https://raw.githubusercontent.com/Cadence-Continuity-Inc/.github/main/assets/cci-banner.png" alt="Cadence Continuity Incorporated - Continuity requires proof, not promise." width="760" />
 </p>
 
 ## Open Verification & Continuity Tooling
