@@ -13,7 +13,7 @@
 | [`cadence-aaif-verify`](https://github.com/Cadence-Continuity-Inc/cadence-aaif-verify) | BSD-3-Clause | Offline synthetic verification fixtures (`C1` to `C12f`) and dual-field tamper controls for AAIF `wg-identity-trust` operational viewpoint scenarios, including multi-hop delegation and originator-authority liveness |
 | [`atlas-retrieval-bench`](https://github.com/Cadence-Continuity-Inc/atlas-retrieval-bench) | MIT | Synthetic Python 3.10+ benchmarks for sentence-to-paragraph retrieval, order-invariant citation provenance (with fail-closed split-brain conflict quarantine), and bounded `int8`/`int4` document-vector rescoring |
 | [`continuity-regression-eval`](https://github.com/Cadence-Continuity-Inc/continuity-regression-eval) | MIT | Synthetic Python 3.10+ evaluation harness for paired model-migration behavioral regressions, insufficient-evidence abstention, and restart-boundary permission gating with canonical SHA-256 receipts |
-| [`cadence-recovery-bench`](https://github.com/Cadence-Continuity-Inc/cadence-recovery-bench) | MIT | Synthetic Python 3.10+ reference decision tables and 20 worked crash/restart recovery fixtures (`R01` to `R20`, 48 cases) across a 6-rung recovery ladder with pluggable adapter hooks |
+| [`cadence-recovery-bench`](https://github.com/Cadence-Continuity-Inc/cadence-recovery-bench) | MIT | Synthetic Python 3.10+ reference decision tables and 21 worked crash/restart recovery fixtures (`R01` to `R21`, 53 cases) across a 6-rung recovery ladder with pluggable adapter hooks |
 
 ### Principles
 
